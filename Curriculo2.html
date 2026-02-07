@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Currículo Erick Volpi Bacovis</title>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+        background-color: #ffffff;
+        display: flex;
+        width: 210mm; /* Largura A4 */
+        min-height: 297mm; /* Altura A4 */
+        margin: 0 auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    /* COLUNA ESQUERDA (Lateral Vermelha) */
+    .sidebar {
+        background-color: #903643; /* Cor aproximada da imagem */
+        color: white;
+        width: 32%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .sidebar h2 {
+        font-size: 10pt;
+        text-transform: uppercase;
+        border-bottom: 2px solid rgba(255,255,255,0.5);
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+    .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+        font-size: 8pt;
+    }
+    .contact-item i {
+        margin-right: 10px;
+        width: 15px;
+        text-align: center;
+    }
+    .sidebar p {
+        font-size: 8pt;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+    .lang-item {
+        margin-bottom: 15px;
+    }
+    .lang-name {
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        font-size: 8pt;
+    }
+    .lang-level {
+        font-size: 7pt;
+        opacity: 0.9;
+    }
+    .bar-container {
+        background-color: rgba(255,255,255,0.3);
+        height: 5px;
+        width: 100%;
+        margin-top: 3px;
+    }
+    .bar-fill {
+        background-color: white;
+        height: 100%;
+    }
+
+    .main-content {
+        width: 68%;
+        padding: 40px 30px;
+        color: #333;
+    }
+    .header-name {
+        color: #903643;
+        font-size: 20pt;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+        line-height: 1;
+    }
+    .section {
+        margin-bottom: 25px;
+        position: relative;
+        padding-left: 20px;
+    }
+   
+    .section::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 55px;
+        bottom: 0;
+        width: 2px;
+        background-color: #555;
+    }
+    .section:last-child::before {
+        display: none;
+    }
+    
+    .section-title {
+        color: #903643;
+        font-size: 10pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        position: relative;
+        left: -35px; 
+    }
+    .section-title i {
+        background-color: #444;
+        color: white;
+        width: 25px;
+        height: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 8pt;
+        margin-right: 10px;
+        border-radius: 2px;
+    }
+
+    /* Estilos dos itens */
+    .job-title {
+        font-weight: 800;
+        font-size: 8pt;
+        color: #000;
+    }
+    .company {
+        font-weight: 400;
+        color: #555;
+    }
+    .date {
+        font-size: 8pt;
+        color: #666;
+        margin-bottom: 5px;
+        display: block;
+    }
+    .job-desc {
+        list-style-type: square;
+        margin-left: 15px;
+        margin-bottom: 15px;
+        font-size: 8pt;
+        line-height: 1.3;
+        color: #444;
+    }
+    .job-desc li {
+        margin-bottom: 3px;
+        color: #903643; 
+    }
+    .job-desc li span {
+        color: #444; 
+    }
+    
+    .list-simple {
+        list-style-type: square;
+        margin-left: 15px;
+        font-size: 8pt;
+        line-height: 1.5;
+    }
+    .list-simple li {
+        color: #903643;
+    }
+    .list-simple li span {
+        color: #444;
+    }
+
+    .icon-box {
+        display: inline-block;
+        width: 20px;
+    }
+
+    @media print {
+        body {
+            width: 100%;
+            height: auto;
+            box-shadow: none;
+            -webkit-print-color-adjust: exact;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div>
+            <h2>CONTATO</h2>
+            <div class="contact-item">
+                <span class="icon-box">📍</span> Curitiba, PR
+            </div>
+            <div class="contact-item">
+                <span class="icon-box">📞</span> (41) 99898-6570
+            </div>
+            <div class="contact-item">
+                <span class="icon-box">✉️</span> erickvolpibacovis@gmail.com
+            </div>
+            <div class="contact-item">
+                <span class="icon-box">🔗</span> https://github.com/erickvolpibacovis-bit
+                 </div>
+            <div class="contact-item">
+                <span class="icon-box">🎂</span> 14/04/2004
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.5); margin: 10px 0;">
+
+        <div>
+            <h2>PERFIL</h2>
+            <p>Sou estudante de Bacharelado de engenharia de Software na Universidade Positivo, em busca de estágio em Cibersegurança ou Desenvolvimento. Possuo experiência em suporte ao cliente, com forte habilidade de comunicação. Sou proativo, com facilidade para aprender novas tecnologias e implementar soluções práticas.</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.5); margin: 10px 0;">
+
+        <div>
+            <h2>IDIOMAS</h2>
+            
+            <div class="lang-item">
+                <div class="lang-name">Português:</div>
+                <div class="lang-level">Língua materna</div>
+            </div>
+
+            <div class="lang-item">
+                <div class="lang-name">Inglês: <span>C2</span></div>
+                <div class="lang-level">Proficiente</div>
+                <div class="bar-container"><div class="bar-fill" style="width: 100%;"></div></div>
+            </div>
+
+            <div class="lang-item">
+                <div class="lang-name">Espanhol: <span>B2</span></div>
+                <div class="lang-level">Intermediário</div>
+                <div class="bar-container"><div class="bar-fill" style="width: 60%;"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header-name">ERICK VOLPI BACOVIS</div>
+
+        <div class="section">
+            <div class="section-title"><i>💼</i> EXPERIÊNCIA PROFESSIONAL</div>
+            
+            <div style="margin-bottom: 20px;">
+                <div class="job-title">Telemarketing <span class="company">Concentrix</span></div>
+                <div class="date">03/2025 - 06/2025</div>
+                <ul class="job-desc">
+                    <li><span>Realização de chamadas ativas para cobrança de serviços.</span></li>
+                    <li><span>Foco na resolução de problemas e registro detalhado das interações.</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="job-title">Suporte ao Cliente <span class="company">Foundever</span></div>
+                <div class="date">07/2025 - 01/2026</div>
+                <ul class="job-desc">
+                    <li><span>Atendimento a clientes para resolução de problemas técnicos e operacionais.</span></li>
+                    <li><span>Colaboração com a equipe de suporte para melhoria continua da experiência do usuário.</span></li>
+                    <li><span>Garantia da satisfação do cliente através de suporte eficiente e preciso.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title"><i>🎓</i> FORMAÇÃO ACADÊMICA</div>
+            
+            <div style="margin-bottom: 15px;">
+                <div class="job-title">Bacharelado</div>
+                <div class="company" style="color: black;">Universidade Positivo - 01/2025 - 12/2030 atual</div>
+            </div>
+
+       
+            <div style="margin-bottom: 15px;">
+                <div class="job-title">Bacharelado</div>
+                <div class="company" style="color: black;">Pontifícia Universidade Católica do Paraná - 06/2023  - 04/2024 </div>
+            </div>
+ 
+
+            <div style="margin-bottom: 15px;">
+
+                <div class="job-title">Cursos técnicos: Intercâmbio</div>
+                <div class="company" style="color: black;">Leo Hayes Highschool - 01/2023 - 06/2023</div>
+            </div>
+
+        
+            <div style="margin-bottom: 15px;">
+                <div class="job-title">Ensino Médio Completo</div>
+                <div class="company" style="color: black;">Bom Jesus Divina Providência - 01/2019 - 12/2022</div>
+            </div>
+            </div>
+
+        <div class="section">
+            <div class="section-title"><i>⚙️</i> HABILIDADES E COMPETÊNCIAS</div>
+            <ul class="list-simple">
+                <li><span>Python</span></li>
+                <li><span>HTML</span></li>
+                <li><span>Azure AI</span></li>
+                <li><span>CSS</span></li>
+                <li><span>Linux</span></li>
+                <li><span>Android Dev</span></li>
+                <li><span>Windows 10/11</span></li>
+                <li><span>Conhecimento em atendimento ao cliente</span></li>
+                <li><span>Proatividade para resolução de problemas</span></li>
+                <li><span>Boa comunicação com a equipe</span></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title"><i>🎖️</i> CERTIFICAÇÕES</div>
+            <ul class="list-simple">
+                <li><span>Advanced Python: Top Tools for Data Science and Engineering (LinkedIn Learning)</span></li>
+                <li><span>Azure AI for Developers: OpenAI Services (LinkedIn Learning)</span></li>
+                <li><span>Building AI-Powered Android Apps with Gemini (LinkedIn Learning)</span></li>
+                <li><span>Learning Linux Shell Scripting & Command Line (LinkedIn Learning)</span></li>
+                <li><span>Excel Essential Training (LinkedIn Learning)</span></li>
+                <li><span>Inglês – Phill Youngs (2019-2021)</span></li>
+            </ul>
+        </div>
+
+        <div class="section" style="border: none;"> <div class="section-title"><i>📋</i> OBJETIVO</div>
+            <ul class="list-simple">
+                <li><span>Estou em busca de desenvolver meus conhecimentos e me aprofundar na área de cibersegurança e desenvolvimento de software.</span></li>
+                <li><span>Em busca do primeiro estágio na área de tecnologia.</span></li>
+                <li><span>Busco a colocação em uma empresa que valorize o aprendizado contínuo e o desenvolvimento profissional.</span></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
